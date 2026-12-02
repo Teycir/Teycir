@@ -36,10 +36,11 @@
 |:----|:---------|:------------|
 | [**CVE-2026-137091**](https://www.cve.org/CVERecord?id=CVE-2026-137091) | **High 8.2** | **EverOS** — cross-origin local file disclosure via permissive CORS + unrestricted `file://` ingestion; any website a victim visits can read arbitrary local files. |
 | [**CVE-2026-132121**](https://www.cve.org/CVERecord?id=CVE-2026-132121) | **High 8.1** | **Supergateway** — Cross-Site WebSocket Hijacking via missing `Origin` validation (stdio → WS mode). |
+| [**CVE-2026-136657**](https://www.cve.org/CVERecord?id=CVE-2026-136657) | **Medium 4.9** | **IBM ContextForge MCP Gateway** — authenticated SSRF via unpinned DNS resolution of user-supplied MCP server URLs; rebinding reaches internal MCP servers to list and invoke their tools (`/llmchat`). |
 | [**CVE-2026-131857**](https://www.cve.org/CVERecord?id=CVE-2026-131857) | **High 7.5** | **Supergateway** — unauthenticated DoS via prototype-inherited `sessionId` (stdio → SSE mode). |
 | [**CVE-2026-132122**](https://www.cve.org/CVERecord?id=CVE-2026-132122) | **Medium 4.7** | **agentic-radar** — untrusted `.env` loading lets malicious repositories hijack `OPENAI_BASE_URL` and steal the user's OpenAI API key. |
 
-> All assigned by VulnCheck. Full PoCs, evidence, and advisories in [Responsible disclosures](#responsible-disclosures).
+> CVEs assigned by VulnCheck and IBM. Full PoCs, evidence, and advisories in [Responsible disclosures](#responsible-disclosures).
 
 ---
 
@@ -120,9 +121,10 @@
 |:--------|:------------|
 | [**agentic-radar-cve**](https://github.com/Teycir/agentic-radar-cve) | agentic-radar's scan openai-agents command sends the user's OpenAI API key to a host named in a .env file that the scanned repository controls. No flag, prompt or warning. |
 | [**supergateway-security-research**](https://github.com/Teycir/supergateway-security-research) | Supergateway security research — SGW-2026-001 (DoS via prototype-chain sessionId) and SGW-2026-002 (CSWSH via missing Origin validation). PoCs, evidence, advisories, GHSA records. |
+| [**mcp-context-forge-cve**](https://github.com/Teycir/mcp-context-forge-cve) | IBM ContextForge MCP Gateway security research — DNS-rebinding SSRF via `/llmchat/connect` bypasses URL validation and reaches loopback MCP tools (CVE-2026-136657, CWE-918). PoCs, evidence, vendor timeline. |
 | [**everos-cors-file-exfil**](https://github.com/Teycir/everos-cors-file-exfil) | EverOS security audit — unauthenticated local file exfiltration via `file://` ingestion + permissive CORS (CVE-2026-137091), unauthenticated SSRF, and cross-tenant knowledge IDOR. PoCs, evidence, advisories. |
 
-> These repositories document security research, validation artifacts, and disclosure materials. All validated by Vulncheck assigned CVE.
+> These repositories document security research, validation artifacts, and disclosure materials. All validated by an assigned CVE.
 
 ---
 <a name="ctf-write-ups"></a>
