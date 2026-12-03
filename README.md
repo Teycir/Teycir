@@ -132,4 +132,4 @@
 
 | Project | Description |
 |:--------|:------------|
-| [**ArkxCTF**](https://github.com/Teycir/ArkxCTF) | Eight authorized AI-agent security CTF write-ups exploring tool trust boundaries, MCP resource exposure, injection, and authorization flaws, with root causes, impact, and remediation guidance. |
+| [**ArkxCTF**](https://github.com/Teycir/ArkxCTF) | All 27 levels of the authorized Arkx CTF cleared (Beginner, Advanced, Expert, DEFCON) with full write-ups — tool trust boundaries, confused-deputy authz flaws, ECB token forgery, binary pwn via file tools, SSRF, and direct A2A protocol bypass — with root causes, impact, and remediation guidance. |
