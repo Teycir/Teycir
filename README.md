@@ -34,13 +34,19 @@
 
 | CVE | Severity | Description |
 |:----|:---------|:------------|
-| [**CVE-2026-137091**](https://www.cve.org/CVERecord?id=CVE-2026-137091) | **High 8.2** | **EverOS** — cross-origin local file disclosure via permissive CORS + unrestricted `file://` ingestion; any website a victim visits can read arbitrary local files. |
-| [**CVE-2026-132121**](https://www.cve.org/CVERecord?id=CVE-2026-132121) | **High 8.1** | **Supergateway** — Cross-Site WebSocket Hijacking via missing `Origin` validation (stdio → WS mode). |
+| [**CVE-2026-145359**](https://www.cve.org/CVERecord?id=CVE-2026-145359) | **Critical 9.2** | **MCPJungle** — unauthenticated `POST /init` hands out the admin token or disables auth, then lets attackers register STDIO MCP servers for remote code execution. |
+| [**CVE-2026-145360**](https://www.cve.org/CVERecord?id=CVE-2026-145360) | **Critical 9.1** | **bb-browser** — Hub Mode registers its browser clip without auth; `eval`, `cookies`, and `file://` open run in logged-in tabs, stealing HttpOnly cookies and reading local files. |
+| [**CVE-2026-131857**](https://www.cve.org/CVERecord?id=CVE-2026-131857) | **High 8.7** | **Supergateway** — unauthenticated DoS via prototype-inherited `sessionId` (stdio → SSE mode). |
+| [**CVE-2026-132121**](https://www.cve.org/CVERecord?id=CVE-2026-132121) | **High 8.6** | **Supergateway** — Cross-Site WebSocket Hijacking via missing `Origin` validation (stdio → WS mode). |
+| [**CVE-2026-145358**](https://www.cve.org/CVERecord?id=CVE-2026-145358) | **High 7.1** | **markdownify-mcp** — unbounded URL fetch with no timeout; prompt-injected agents exhaust memory or hang the server. |
+| [**CVE-2026-137091**](https://www.cve.org/CVERecord?id=CVE-2026-137091) | **High 7.1** | **EverOS** — cross-origin local file disclosure via permissive CORS + unrestricted `file://` ingestion; any website a victim visits can read arbitrary local files. |
+| [**CVE-2026-145355**](https://www.cve.org/CVERecord?id=CVE-2026-145355) | **Medium 6.9** | **Turso AgentFS** — NFSv3 `LOOKUP` path traversal escapes the overlay base directory; unauthenticated clients read host files and the AgentFS database. |
+| [**CVE-2026-145357**](https://www.cve.org/CVERecord?id=CVE-2026-145357) | **Medium 6.3** | **Metorial Platform** — OAuth token refresh and redirects skip tenant allowlists, leaking refresh tokens, auth codes, and client secrets. |
+| [**CVE-2026-132122**](https://www.cve.org/CVERecord?id=CVE-2026-132122) | **Medium 5.7** | **agentic-radar** — untrusted `.env` loading lets malicious repositories hijack `OPENAI_BASE_URL` and steal the user's OpenAI API key. |
+| [**CVE-2026-145356**](https://www.cve.org/CVERecord?id=CVE-2026-145356) | **Medium 5.7** | **open-multi-agent** — `.agent-workspace` committed as a symlink to `/` escapes the sandbox; prompt injection reads `.env`, SSH keys, and cloud credentials. |
 | [**CVE-2026-136657**](https://www.cve.org/CVERecord?id=CVE-2026-136657) | **Medium 4.9** | **IBM ContextForge MCP Gateway** — authenticated SSRF via unpinned DNS resolution of user-supplied MCP server URLs; rebinding reaches internal MCP servers to list and invoke their tools (`/llmchat`). |
-| [**CVE-2026-131857**](https://www.cve.org/CVERecord?id=CVE-2026-131857) | **High 7.5** | **Supergateway** — unauthenticated DoS via prototype-inherited `sessionId` (stdio → SSE mode). |
-| [**CVE-2026-132122**](https://www.cve.org/CVERecord?id=CVE-2026-132122) | **Medium 4.7** | **agentic-radar** — untrusted `.env` loading lets malicious repositories hijack `OPENAI_BASE_URL` and steal the user's OpenAI API key. |
 
-> CVEs assigned by VulnCheck and IBM. Full PoCs, evidence, and advisories in [Responsible disclosures](#responsible-disclosures).
+> CVEs assigned by VulnCheck and IBM. Scores are CVSS 4.0 base scores; the IBM entry is CVSS 3.1 because IBM published no v4 score. Full PoCs, evidence, and advisories in [Responsible disclosures](#responsible-disclosures).
 
 ---
 
@@ -123,6 +129,12 @@
 | [**supergateway-security-research**](https://github.com/Teycir/supergateway-security-research) | Supergateway security research — SGW-2026-001 (DoS via prototype-chain sessionId) and SGW-2026-002 (CSWSH via missing Origin validation). PoCs, evidence, advisories, GHSA records. |
 | [**mcp-context-forge-cve**](https://github.com/Teycir/mcp-context-forge-cve) | IBM ContextForge MCP Gateway security research — DNS-rebinding SSRF via `/llmchat/connect` bypasses URL validation and reaches loopback MCP tools (CVE-2026-136657, CWE-918). PoCs, evidence, vendor timeline. |
 | [**everos-cors-file-exfil**](https://github.com/Teycir/everos-cors-file-exfil) | EverOS security audit — unauthenticated local file exfiltration via `file://` ingestion + permissive CORS (CVE-2026-137091), unauthenticated SSRF, and cross-tenant knowledge IDOR. PoCs, evidence, advisories. |
+| [**mcpjungle-init-rce**](https://github.com/Teycir/mcpjungle-init-rce) | MCPJungle security research — unauthenticated `POST /init` yields the admin token (or disables auth) and registers STDIO MCP servers for RCE (CVE-2026-145359). PoCs, evidence, vendor timeline. |
+| [**bb-browser-hub-rce-cve-ready**](https://github.com/Teycir/bb-browser-hub-rce-cve-ready) | bb-browser security research — Hub Mode browser clip is unauthenticated; `eval`, `cookies`, and `file://` open run in logged-in tabs (CVE-2026-145360). PoCs, evidence. |
+| [**markdownify-mcp-repo-ssrf**](https://github.com/Teycir/markdownify-mcp-repo-ssrf) | markdownify-mcp security research — unbounded `safeFetch()` body buffering with no timeout enables memory exhaustion and hangs via prompt-injected tool calls (CVE-2026-145358). |
+| [**agentfs-cve**](https://github.com/Teycir/agentfs-cve) | Turso AgentFS security research — NFSv3 `LOOKUP` path traversal escapes the overlay base directory and exposes host files (CVE-2026-145355, CWE-22). PoCs, evidence. |
+| [**memorial-cve**](https://github.com/Teycir/memorial-cve) | Metorial Platform security research — MCP runtime OAuth client skips tenant egress allowlists on token refresh and redirects, leaking secrets (CVE-2026-145357). |
+| [**open-multi-agent-sandbox-escape**](https://github.com/Teycir/open-multi-agent-sandbox-escape) | open-multi-agent security research — symlinked `.agent-workspace` root escapes `resolvePathWithinCwd`, exposing host files to prompt-injected reads (CVE-2026-145356). |
 
 > These repositories document security research, validation artifacts, and disclosure materials. All validated by an assigned CVE.
 
