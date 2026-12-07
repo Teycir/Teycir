@@ -20,13 +20,13 @@
 ## 📌 Contents
 
 - [Security CVEs](#security-cves)
+- [Responsible disclosures](#responsible-disclosures)
+- [CTF Write-ups](#ctf-write-ups)
 - [MCP and agentic AI](#mcp-and-agentic-ai)
 - [Privacy web applications](#privacy-web-applications)
 - [Privacy Chrome Extensions](#privacy-chrome-extensions)
 - [Burp Suite Extensions](#burp-suite-extensions)
 - [Non-AI Security Scanners & OSINT](#non-ai-security-scanners--osint)
-- [Responsible disclosures](#responsible-disclosures)
-- [CTF Write-ups](#ctf-write-ups)
 
 ---
 <a name="security-cves"></a>
@@ -47,6 +47,33 @@
 | [**CVE-2026-136657**](https://www.cve.org/CVERecord?id=CVE-2026-136657) | **Medium 4.9** | **IBM ContextForge MCP Gateway** — authenticated SSRF via unpinned DNS resolution of user-supplied MCP server URLs; rebinding reaches internal MCP servers to list and invoke their tools (`/llmchat`). |
 
 > CVEs assigned by VulnCheck and IBM. Scores are CVSS 4.0 base scores; the IBM entry is CVSS 3.1 because IBM published no v4 score. Full PoCs, evidence, and advisories in [Responsible disclosures](#responsible-disclosures).
+
+---
+<a name="responsible-disclosures"></a>
+## 🧪 Responsible disclosures
+
+| Project | Description |
+|:--------|:------------|
+| [**agentic-radar-cve**](https://github.com/Teycir/agentic-radar-cve) | agentic-radar's scan openai-agents command sends the user's OpenAI API key to a host named in a .env file that the scanned repository controls. No flag, prompt or warning. |
+| [**supergateway-security-research**](https://github.com/Teycir/supergateway-security-research) | Supergateway security research — SGW-2026-001 (DoS via prototype-chain sessionId) and SGW-2026-002 (CSWSH via missing Origin validation). PoCs, evidence, advisories, GHSA records. |
+| [**mcp-context-forge-cve**](https://github.com/Teycir/mcp-context-forge-cve) | IBM ContextForge MCP Gateway security research — DNS-rebinding SSRF via `/llmchat/connect` bypasses URL validation and reaches loopback MCP tools (CVE-2026-136657, CWE-918). PoCs, evidence, vendor timeline. |
+| [**everos-cors-file-exfil**](https://github.com/Teycir/everos-cors-file-exfil) | EverOS security audit — unauthenticated local file exfiltration via `file://` ingestion + permissive CORS (CVE-2026-137091), unauthenticated SSRF, and cross-tenant knowledge IDOR. PoCs, evidence, advisories. |
+| [**mcpjungle-init-rce**](https://github.com/Teycir/mcpjungle-init-rce) | MCPJungle security research — unauthenticated `POST /init` yields the admin token (or disables auth) and registers STDIO MCP servers for RCE (CVE-2026-145359). PoCs, evidence, vendor timeline. |
+| [**bb-browser-hub-rce-cve-ready**](https://github.com/Teycir/bb-browser-hub-rce-cve-ready) | bb-browser security research — Hub Mode browser clip is unauthenticated; `eval`, `cookies`, and `file://` open run in logged-in tabs (CVE-2026-145360). PoCs, evidence. |
+| [**markdownify-mcp-repo-ssrf**](https://github.com/Teycir/markdownify-mcp-repo-ssrf) | markdownify-mcp security research — unbounded `safeFetch()` body buffering with no timeout enables memory exhaustion and hangs via prompt-injected tool calls (CVE-2026-145358). |
+| [**agentfs-cve**](https://github.com/Teycir/agentfs-cve) | Turso AgentFS security research — NFSv3 `LOOKUP` path traversal escapes the overlay base directory and exposes host files (CVE-2026-145355, CWE-22). PoCs, evidence. |
+| [**memorial-cve**](https://github.com/Teycir/memorial-cve) | Metorial Platform security research — MCP runtime OAuth client skips tenant egress allowlists on token refresh and redirects, leaking secrets (CVE-2026-145357). |
+| [**open-multi-agent-sandbox-escape**](https://github.com/Teycir/open-multi-agent-sandbox-escape) | open-multi-agent security research — symlinked `.agent-workspace` root escapes `resolvePathWithinCwd`, exposing host files to prompt-injected reads (CVE-2026-145356). |
+
+> These repositories document security research, validation artifacts, and disclosure materials. All validated by an assigned CVE.
+
+---
+<a name="ctf-write-ups"></a>
+## 🏁 CTF Write-ups
+
+| Project | Description |
+|:--------|:------------|
+| [**ArkxCTF**](https://github.com/Teycir/ArkxCTF) | All 27 levels of the authorized Arkx CTF cleared (Beginner, Advanced, Expert, DEFCON) with full write-ups — tool trust boundaries, confused-deputy authz flaws, ECB token forgery, binary pwn via file tools, SSRF, and direct A2A protocol bypass — with root causes, impact, and remediation guidance. |
 
 ---
 
@@ -117,31 +144,3 @@
 | [**SeekYou**](https://github.com/Teycir/SeekYou) | OSINT on IP / domain / ASN | `TypeScript` `Next.js` `CF Workers` |
 | [**IotScanner**](https://github.com/Teycir/IotScanner) | IoT device vulnerability scanner | `Python` |
 | [**honeypotscan**](https://github.com/Teycir/honeypotscan) | Honeypot token scanner · 13 scam patterns · ETH/Polygon/Arbitrum | `TypeScript` `Next.js` `CF Workers` |
-
-
----
-<a name="responsible-disclosures"></a>
-## 🧪 Responsible disclosures
-
-| Project | Description |
-|:--------|:------------|
-| [**agentic-radar-cve**](https://github.com/Teycir/agentic-radar-cve) | agentic-radar's scan openai-agents command sends the user's OpenAI API key to a host named in a .env file that the scanned repository controls. No flag, prompt or warning. |
-| [**supergateway-security-research**](https://github.com/Teycir/supergateway-security-research) | Supergateway security research — SGW-2026-001 (DoS via prototype-chain sessionId) and SGW-2026-002 (CSWSH via missing Origin validation). PoCs, evidence, advisories, GHSA records. |
-| [**mcp-context-forge-cve**](https://github.com/Teycir/mcp-context-forge-cve) | IBM ContextForge MCP Gateway security research — DNS-rebinding SSRF via `/llmchat/connect` bypasses URL validation and reaches loopback MCP tools (CVE-2026-136657, CWE-918). PoCs, evidence, vendor timeline. |
-| [**everos-cors-file-exfil**](https://github.com/Teycir/everos-cors-file-exfil) | EverOS security audit — unauthenticated local file exfiltration via `file://` ingestion + permissive CORS (CVE-2026-137091), unauthenticated SSRF, and cross-tenant knowledge IDOR. PoCs, evidence, advisories. |
-| [**mcpjungle-init-rce**](https://github.com/Teycir/mcpjungle-init-rce) | MCPJungle security research — unauthenticated `POST /init` yields the admin token (or disables auth) and registers STDIO MCP servers for RCE (CVE-2026-145359). PoCs, evidence, vendor timeline. |
-| [**bb-browser-hub-rce-cve-ready**](https://github.com/Teycir/bb-browser-hub-rce-cve-ready) | bb-browser security research — Hub Mode browser clip is unauthenticated; `eval`, `cookies`, and `file://` open run in logged-in tabs (CVE-2026-145360). PoCs, evidence. |
-| [**markdownify-mcp-repo-ssrf**](https://github.com/Teycir/markdownify-mcp-repo-ssrf) | markdownify-mcp security research — unbounded `safeFetch()` body buffering with no timeout enables memory exhaustion and hangs via prompt-injected tool calls (CVE-2026-145358). |
-| [**agentfs-cve**](https://github.com/Teycir/agentfs-cve) | Turso AgentFS security research — NFSv3 `LOOKUP` path traversal escapes the overlay base directory and exposes host files (CVE-2026-145355, CWE-22). PoCs, evidence. |
-| [**memorial-cve**](https://github.com/Teycir/memorial-cve) | Metorial Platform security research — MCP runtime OAuth client skips tenant egress allowlists on token refresh and redirects, leaking secrets (CVE-2026-145357). |
-| [**open-multi-agent-sandbox-escape**](https://github.com/Teycir/open-multi-agent-sandbox-escape) | open-multi-agent security research — symlinked `.agent-workspace` root escapes `resolvePathWithinCwd`, exposing host files to prompt-injected reads (CVE-2026-145356). |
-
-> These repositories document security research, validation artifacts, and disclosure materials. All validated by an assigned CVE.
-
----
-<a name="ctf-write-ups"></a>
-## 🏁 CTF Write-ups
-
-| Project | Description |
-|:--------|:------------|
-| [**ArkxCTF**](https://github.com/Teycir/ArkxCTF) | All 27 levels of the authorized Arkx CTF cleared (Beginner, Advanced, Expert, DEFCON) with full write-ups — tool trust boundaries, confused-deputy authz flaws, ECB token forgery, binary pwn via file tools, SSRF, and direct A2A protocol bypass — with root causes, impact, and remediation guidance. |
