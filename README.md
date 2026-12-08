@@ -34,6 +34,7 @@
 
 | CVE | Severity | Description |
 |:----|:---------|:------------|
+| [**CVE-2026-147579**](https://www.cve.org/CVERecord?id=CVE-2026-147579) | **Critical 9.3** | **agent-infra/sandbox** — nginx API-key gateway auth bypass via `$request_uri` query-string suffix (`?x=.json`); unauthenticated file download via `/v1/file/download` and container-root RCE via `/v1/shell/ws` + passwordless `sudo` (CVSS 3.1: 9.8). |
 | [**CVE-2026-145359**](https://www.cve.org/CVERecord?id=CVE-2026-145359) | **Critical 9.2** | **MCPJungle** — unauthenticated `POST /init` hands out the admin token or disables auth, then lets attackers register STDIO MCP servers for remote code execution. |
 | [**CVE-2026-145360**](https://www.cve.org/CVERecord?id=CVE-2026-145360) | **Critical 9.1** | **bb-browser** — Hub Mode registers its browser clip without auth; `eval`, `cookies`, and `file://` open run in logged-in tabs, stealing HttpOnly cookies and reading local files. |
 | [**CVE-2026-131857**](https://www.cve.org/CVERecord?id=CVE-2026-131857) | **High 8.7** | **Supergateway** — unauthenticated DoS via prototype-inherited `sessionId` (stdio → SSE mode). |
@@ -54,6 +55,7 @@
 
 | Project | Description |
 |:--------|:------------|
+| [**agent-infra-sandbox-auth-bypass**](https://github.com/Teycir/agent-infra-sandbox-auth-bypass) | agent-infra/sandbox nginx API-key gateway auth bypass via `$request_uri` query-string suffix (`?x=.json`); unauthenticated file download via `/v1/file/download` and container-root RCE via `/v1/shell/ws` + passwordless `sudo` (CVE-2026-147579, CWE-288). PoCs, evidence, vendor timeline. |
 | [**agentic-radar-cve**](https://github.com/Teycir/agentic-radar-cve) | agentic-radar's scan openai-agents command sends the user's OpenAI API key to a host named in a .env file that the scanned repository controls. No flag, prompt or warning. |
 | [**supergateway-security-research**](https://github.com/Teycir/supergateway-security-research) | Supergateway security research — SGW-2026-001 (DoS via prototype-chain sessionId) and SGW-2026-002 (CSWSH via missing Origin validation). PoCs, evidence, advisories, GHSA records. |
 | [**mcp-context-forge-cve**](https://github.com/Teycir/mcp-context-forge-cve) | IBM ContextForge MCP Gateway security research — DNS-rebinding SSRF via `/llmchat/connect` bypasses URL validation and reaches loopback MCP tools (CVE-2026-136657, CWE-918). PoCs, evidence, vendor timeline. |
