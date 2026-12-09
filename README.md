@@ -32,20 +32,20 @@
 <a name="security-cves"></a>
 ## 🛡️ Security CVEs
 
-| CVE | Severity | Description |
-|:----|:---------|:------------|
-| [**CVE-2026-147579**](https://www.cve.org/CVERecord?id=CVE-2026-147579) | **Critical 9.3** | **agent-infra/sandbox** — nginx API-key gateway auth bypass via `$request_uri` query-string suffix (`?x=.json`); unauthenticated file download via `/v1/file/download` and container-root RCE via `/v1/shell/ws` + passwordless `sudo` (CVSS 3.1: 9.8). |
-| [**CVE-2026-145359**](https://www.cve.org/CVERecord?id=CVE-2026-145359) | **Critical 9.2** | **MCPJungle** — unauthenticated `POST /init` hands out the admin token or disables auth, then lets attackers register STDIO MCP servers for remote code execution. |
-| [**CVE-2026-145360**](https://www.cve.org/CVERecord?id=CVE-2026-145360) | **Critical 9.1** | **bb-browser** — Hub Mode registers its browser clip without auth; `eval`, `cookies`, and `file://` open run in logged-in tabs, stealing HttpOnly cookies and reading local files. |
-| [**CVE-2026-131857**](https://www.cve.org/CVERecord?id=CVE-2026-131857) | **High 8.7** | **Supergateway** — unauthenticated DoS via prototype-inherited `sessionId` (stdio → SSE mode). |
-| [**CVE-2026-132121**](https://www.cve.org/CVERecord?id=CVE-2026-132121) | **High 8.6** | **Supergateway** — Cross-Site WebSocket Hijacking via missing `Origin` validation (stdio → WS mode). |
-| [**CVE-2026-145358**](https://www.cve.org/CVERecord?id=CVE-2026-145358) | **High 7.1** | **markdownify-mcp** — unbounded URL fetch with no timeout; prompt-injected agents exhaust memory or hang the server. |
-| [**CVE-2026-137091**](https://www.cve.org/CVERecord?id=CVE-2026-137091) | **High 7.1** | **EverOS** — cross-origin local file disclosure via permissive CORS + unrestricted `file://` ingestion; any website a victim visits can read arbitrary local files. |
-| [**CVE-2026-145355**](https://www.cve.org/CVERecord?id=CVE-2026-145355) | **Medium 6.9** | **Turso AgentFS** — NFSv3 `LOOKUP` path traversal escapes the overlay base directory; unauthenticated clients read host files and the AgentFS database. |
-| [**CVE-2026-145357**](https://www.cve.org/CVERecord?id=CVE-2026-145357) | **Medium 6.3** | **Metorial Platform** — OAuth token refresh and redirects skip tenant allowlists, leaking refresh tokens, auth codes, and client secrets. |
-| [**CVE-2026-132122**](https://www.cve.org/CVERecord?id=CVE-2026-132122) | **Medium 5.7** | **agentic-radar** — untrusted `.env` loading lets malicious repositories hijack `OPENAI_BASE_URL` and steal the user's OpenAI API key. |
-| [**CVE-2026-145356**](https://www.cve.org/CVERecord?id=CVE-2026-145356) | **Medium 5.7** | **open-multi-agent** — `.agent-workspace` committed as a symlink to `/` escapes the sandbox; prompt injection reads `.env`, SSH keys, and cloud credentials. |
-| [**CVE-2026-136657**](https://www.cve.org/CVERecord?id=CVE-2026-136657) | **Medium 4.9** | **IBM ContextForge MCP Gateway** — authenticated SSRF via unpinned DNS resolution of user-supplied MCP server URLs; rebinding reaches internal MCP servers to list and invoke their tools (`/llmchat`). |
+| CVE | Vendor | Severity | Description |
+|:----|:-------|:---------|:------------|
+| [**CVE-2026-147579**](https://www.cve.org/CVERecord?id=CVE-2026-147579) | agent-infra (ByteDance) | **Critical 9.3** | **agent-infra/sandbox** — nginx API-key gateway auth bypass via `$request_uri` query-string suffix (`?x=.json`); unauthenticated file download via `/v1/file/download` and container-root RCE via `/v1/shell/ws` + passwordless `sudo` (CVSS 3.1: 9.8). |
+| [**CVE-2026-145359**](https://www.cve.org/CVERecord?id=CVE-2026-145359) | mcpjungle | **Critical 9.2** | **MCPJungle** — unauthenticated `POST /init` hands out the admin token or disables auth, then lets attackers register STDIO MCP servers for remote code execution. |
+| [**CVE-2026-145360**](https://www.cve.org/CVERecord?id=CVE-2026-145360) | epiral | **Critical 9.1** | **bb-browser** — Hub Mode registers its browser clip without auth; `eval`, `cookies`, and `file://` open run in logged-in tabs, stealing HttpOnly cookies and reading local files. |
+| [**CVE-2026-131857**](https://www.cve.org/CVERecord?id=CVE-2026-131857) | supercorp-ai | **High 8.7** | **Supergateway** — unauthenticated DoS via prototype-inherited `sessionId` (stdio → SSE mode). |
+| [**CVE-2026-132121**](https://www.cve.org/CVERecord?id=CVE-2026-132121) | supercorp-ai | **High 8.6** | **Supergateway** — Cross-Site WebSocket Hijacking via missing `Origin` validation (stdio → WS mode). |
+| [**CVE-2026-145358**](https://www.cve.org/CVERecord?id=CVE-2026-145358) | zcaceres | **High 7.1** | **markdownify-mcp** — unbounded URL fetch with no timeout; prompt-injected agents exhaust memory or hang the server. |
+| [**CVE-2026-137091**](https://www.cve.org/CVERecord?id=CVE-2026-137091) | EverMind AI | **High 7.1** | **EverOS** — cross-origin local file disclosure via permissive CORS + unrestricted `file://` ingestion; any website a victim visits can read arbitrary local files. |
+| [**CVE-2026-145355**](https://www.cve.org/CVERecord?id=CVE-2026-145355) | Turso | **Medium 6.9** | **Turso AgentFS** — NFSv3 `LOOKUP` path traversal escapes the overlay base directory; unauthenticated clients read host files and the AgentFS database. |
+| [**CVE-2026-145357**](https://www.cve.org/CVERecord?id=CVE-2026-145357) | Metorial | **Medium 6.3** | **Metorial Platform** — OAuth token refresh and redirects skip tenant allowlists, leaking refresh tokens, auth codes, and client secrets. |
+| [**CVE-2026-132122**](https://www.cve.org/CVERecord?id=CVE-2026-132122) | SplxAI | **Medium 5.7** | **agentic-radar** — untrusted `.env` loading lets malicious repositories hijack `OPENAI_BASE_URL` and steal the user's OpenAI API key. |
+| [**CVE-2026-145356**](https://www.cve.org/CVERecord?id=CVE-2026-145356) | YuanASI | **Medium 5.7** | **open-multi-agent** — `.agent-workspace` committed as a symlink to `/` escapes the sandbox; prompt injection reads `.env`, SSH keys, and cloud credentials. |
+| [**CVE-2026-136657**](https://www.cve.org/CVERecord?id=CVE-2026-136657) | IBM | **Medium 4.9** | **IBM ContextForge MCP Gateway** — authenticated SSRF via unpinned DNS resolution of user-supplied MCP server URLs; rebinding reaches internal MCP servers to list and invoke their tools (`/llmchat`). |
 
 > CVEs assigned by VulnCheck and IBM. Scores are CVSS 4.0 base scores; the IBM entry is CVSS 3.1 because IBM published no v4 score. Full PoCs, evidence, and advisories in [Responsible disclosures](#responsible-disclosures).
 
@@ -137,7 +137,6 @@
 
 | Project | Description | Tech |
 |:--------|:------------|:-----|
-| [**Excalibur**](https://github.com/Teycir/Excalibur) | Private repository. Chrome extension + Burp Suite extension solution to bypass WAF by extractinng HAR and cookies and feeding the data automatically and at scale to burp suite, or fo autonomous use  | `Typescript` `Python` |
 | [**APIHunter**](https://github.com/Teycir/ApiHunter) | Scrapes fast hundreds of APIs and finds vulnerabilities, bypasses WAF and uses YAML patterns that are extensible | `Rust` |
 | [**DiffCatcher**](https://github.com/Teycir/DiffCatcher) | Git repo discovery · diff capture · code element extraction | `Rust` |
 | [**ZkPatternMatcher**](https://github.com/Teycir/ZkPatternMatcher) | YAML-pattern vuln detection for ZK circuits | `Rust` |

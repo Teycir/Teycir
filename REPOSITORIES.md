@@ -32,7 +32,6 @@ Organized by domain/type of application. **100+ repositories** across security, 
 | [Sanitizit](https://github.com/Teycir/Sanitizit) | Automatically redact PII before sharing with AI assistants | HTML, JavaScript | No |
 | [LibreWolfTorRouting](https://github.com/Teycir/LibreWolfTorRouting) | Route through Tor network with a single click | HTML, JavaScript | No |
 | [librewolf-cookie-extension](https://github.com/Teycir/librewolf-cookie-extension) | Cookie management for LibreWolf | JavaScript | Yes |
-| [Excalibur](https://github.com/Teycir/Excalibur) | Dual-component security testing tool. Chrome extension records HTTP traffic during manual interaction. HAR file import for automated testing | Chrome Extension, Python | Yes |
 
 ---
 
