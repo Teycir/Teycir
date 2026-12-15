@@ -22,11 +22,7 @@
 - [Security CVEs](#security-cves)
 - [Responsible disclosures](#responsible-disclosures)
 - [CTF Write-ups](#ctf-write-ups)
-- [MCP and agentic AI](#mcp-and-agentic-ai)
-- [Privacy web applications](#privacy-web-applications)
-- [Privacy Chrome Extensions](#privacy-chrome-extensions)
-- [Burp Suite Extensions](#burp-suite-extensions)
-- [Non-AI Security Scanners & OSINT](#non-ai-security-scanners--osint)
+- [AI security tooling](#ai-security-tooling)
 
 ---
 <a name="security-cves"></a>
@@ -79,8 +75,9 @@
 
 ---
 
-## 🤖 MCP and agentic AI
-<a name="mcp-agentic-ai"></a>
+<a name="ai-security-tooling"></a>
+## 🤖 AI security tooling
+
 | Project | Description | Tech |
 |:--------|:------------|:-----|
 | [**ArxivExplorer**](https://github.com/Teycir/ArxivExplorer) | AI-enhanced semantic search engine for arXiv research papers. | `TypeScript` `Next.js` `CF Workers` |
@@ -95,53 +92,3 @@
 | [**AIJailbreaksRanking**](https://github.com/Teycir/AIJailbreaksRanking) | Evidence-graded ranking of LLM jailbreak techniques, with evaluator discipline and documented failures. | `Typescript`|
 
 > This and a suite of MCP servers turning best-in-class security tools into AI-callable primitives — scan, instrument, and audit from any MCP-compatible client.
-
-
----
-<a name="privacy-web-applications"></a>
-## 🌐 Privacy web applications
-
-| Project | Description | Tech |
-|:--------|:------------|:-----|
-| [**Timeseal** ](https://github.com/Teycir/Timeseal) | Time-locked encryption vault · Dead Man's Switch · AES-256 split-key | `TypeScript` `Next.js` `CF Workers` |
-| [**Sanctum** ](https://github.com/Teycir/Sanctum) | Zero-trust vault · XChaCha20-Poly1305 · Argon2id · Plausible deniability | `TypeScript` `Next.js` `CF Workers` |
-| [**Ghostreceipt**](https://github.com/Teycir/Ghostreceipt) | ZK payment proofs · PII redaction · Multi-chain consensus oracle | `TypeScript` `Next.js` `CF Workers` |
-| [**GhostChat**](https://github.com/Teycir/GhostChat) | True P2P encrypted chat · WebRTC · serverless · self-destructing | `TypeScript` `Next.js` `CF Workers` |
-| [**TrustCircle**](https://github.com/Teycir/TrustCircle) | File timestamping vault on IPFS | `TypeScript` `Next.js` `CF Workers` |
-
----
-<a name="privacy-chrome-extensions"></a>
-## 🔌 Privacy Chrome Extensions
-
-| Project | Description | Tech |
-|:--------|:------------|:-----|
-| [**Sanitizit**](https://github.com/Teycir/Sanitizit) | Auto-redact PII before sharing with AI assistants | `TypeScript` |
-| [**ScrambleText**](https://github.com/Teycir/ScrambleText) | Homoglyph transforms to evade AI/moderation systems | `TypeScript` |
-| [**LibreWolfTorRouting**](https://github.com/Teycir/LibreWolfTorRouting) | One-click Tor routing for LibreWolf | `TypeScript` |
-
----
-<a name="burp-suite-extensions"></a>
-## 🛠️ Burp Suite Extensions
-
-| Project | Description | Tech |
-|:--------|:------------|:-----|
-| [**BurpAPISecuritySuite**](https://github.com/Teycir/BurpAPISecuritySuite) | 15 attack types · 108+ payloads · BOLA/IDOR detection · AI integration · OWASP API Top 10 | `Python` |
-| [**BurpWpsScan**](https://github.com/Teycir/BurpWpsScan) | WordPress deep scanning extension | `Python` |
-| [**BurpCopyIssues**](https://github.com/Teycir/BurpCopyIssues) | Easy issue copy extension | `Python` |
-| [**BurpComplianceScanner**](https://github.com/Teycir/BurpComplianceScanner) | Compliance and regulatory scan automation | `Python` |
-
-
----
-<a name="non-ai-security-scanners--osint"></a>
-## 🔍 Non AI Security Scanners & OSINT
-
-| Project | Description | Tech |
-|:--------|:------------|:-----|
-| [**APIHunter**](https://github.com/Teycir/ApiHunter) | Scrapes fast hundreds of APIs and finds vulnerabilities, bypasses WAF and uses YAML patterns that are extensible | `Rust` |
-| [**DiffCatcher**](https://github.com/Teycir/DiffCatcher) | Git repo discovery · diff capture · code element extraction | `Rust` |
-| [**ZkPatternMatcher**](https://github.com/Teycir/ZkPatternMatcher) | YAML-pattern vuln detection for ZK circuits | `Rust` |
-| [**ZkPatternFuzz**](https://github.com/Teycir/ZkPatternFuzz) | Yaml pattern based fuzzer for ZK circuits | `Rust` |
-| [**smartcontractpatternfinder**](https://github.com/Teycir/smartcontractpatternfinder) | High-performance Rust tool for detecting security vulnerabilities in smart contracts. | `Rust` |
-| [**SeekYou**](https://github.com/Teycir/SeekYou) | OSINT on IP / domain / ASN | `TypeScript` `Next.js` `CF Workers` |
-| [**IotScanner**](https://github.com/Teycir/IotScanner) | IoT device vulnerability scanner | `Python` |
-| [**honeypotscan**](https://github.com/Teycir/honeypotscan) | Honeypot token scanner · 13 scam patterns · ETH/Polygon/Arbitrum | `TypeScript` `Next.js` `CF Workers` |
