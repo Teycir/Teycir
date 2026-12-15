@@ -9,9 +9,9 @@
 
 ## ⚡ Tech Stack
 
-<img src="https://skillicons.dev/icons?i=rust,python,ts,java,solidity,bash&theme=dark&perline=6"/>
+<img src="https://skillicons.dev/icons?i=rust,python,ts,java,cs,solidity,bash&theme=dark&perline=7"/>
 <br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,cloudflare,docker,linux,github&theme=dark&perline=6"/>
+<img src="https://skillicons.dev/icons?i=dotnet,react,nextjs,cloudflare,docker,linux,github&theme=dark&perline=7"/>
 
 </div>
 
