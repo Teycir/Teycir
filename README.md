@@ -23,6 +23,7 @@
 - [Responsible disclosures](#responsible-disclosures)
 - [CTF Write-ups](#ctf-write-ups)
 - [AI security tooling](#ai-security-tooling)
+- [API security tooling](#api-security-tooling)
 
 ---
 <a name="security-cves"></a>
@@ -84,7 +85,6 @@
 | [**McPwn**](https://github.com/Teycir/Mcpwn) | Automated MCP server security scanner · RCE · path traversal · prompt injection · protocol fuzzing · semantic detection · SARIF output | `Python` |
 | [**SkillsGuard**](https://github.com/Teycir/SkillsGuard) | Automated SKILLS static security scanner· API. CLI. MCP . SKILL . SARIF output | `TypeScript` |
 | [**Butler**](https://github.com/Teycir/Butler) | LangGraph powered persistent coordination and memory layer for AI coding agents. | `Typescript` |
-| [**Checkapis**](https://github.com/Teycir/checkapis) | Checks LLM API validity and status in batches then reports | `TypeScript` `Next.js` `CF Workers` |
 | [**Gist**](https://github.com/Teycir/Gist) | AI-enhanced summary engine for SERP. | `TypeScript`|
 | [**AgentSec**](https://github.com/Teycir/AgentSec) | Lightweight, local-first security testing command-line tool (CLI) built in Rust that scans LLM wrappers, RAG databases, and autonomous AI agents for OWASP Top 10 vulnerabilities. | `Rust`|
 | [**AgenticSecurityArsenal**](https://github.com/Teycir/AgenticSecurityArsenal) | A modular security assessment knowledge base and safe testing scaffold for LLM applications, AI agents, MCP servers, tool integrations, RAG systems, and A2A workflows. | `Python`|
@@ -92,3 +92,14 @@
 | [**AIJailbreaksRanking**](https://github.com/Teycir/AIJailbreaksRanking) | Evidence-graded ranking of LLM jailbreak techniques, with evaluator discipline and documented failures. | `Typescript`|
 
 > This and a suite of MCP servers turning best-in-class security tools into AI-callable primitives — scan, instrument, and audit from any MCP-compatible client.
+
+---
+
+<a name="api-security-tooling"></a>
+## 🔐 API security tooling
+
+| Project | Description | Tech |
+|:--------|:------------|:-----|
+| [**ApiHunter**](https://github.com/Teycir/ApiHunter) | Async API security scanner in Rust — CORS, CSP, GraphQL, JWT, OpenAPI, and active API posture checks. | `Rust` |
+| [**BurpAPISecuritySuite**](https://github.com/Teycir/BurpAPISecuritySuite) | Comprehensive Burp Suite API security extension — 15 attack types, 108+ payloads, BOLA/IDOR detection, AI integration, Nuclei & Turbo Intruder support. | `Java` `Python` |
+| [**CheckAPIs**](https://github.com/Teycir/checkapis) | Checks LLM API validity and status in batches then reports | `TypeScript` `Next.js` `CF Workers` |
