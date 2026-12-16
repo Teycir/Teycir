@@ -112,6 +112,6 @@
 
 | Project | Description | Tech |
 |:--------|:------------|:-----|
-| [**GhostChat**](https://github.com/Teycir/GhostChat) | True P2P encrypted chat via WebRTC. Messages vanish, no servers, no accounts, self-destructing. | `TypeScript` |
-| [**Timeseal**](https://github.com/Teycir/Timeseal) | Time-locked encryption vault with Dead Man's Switch. AES-256, split-key crypto. | `TypeScript` |
-| [**Sanctum**](https://github.com/Teycir/Sanctum) | Zero-trust encrypted vault with cryptographic plausible deniability. RAM-only, IPFS-backed. | `TypeScript` |
+| [**GhostChat**](https://github.com/Teycir/GhostChat) | True P2P encrypted chat via WebRTC. Messages vanish, no servers, no accounts, self-destructing. | `TypeScript` `Next.js` `CF Workers` |
+| [**Timeseal**](https://github.com/Teycir/Timeseal) | Time-locked encryption vault with Dead Man's Switch. AES-256, split-key crypto. | `TypeScript` `Next.js` `CF Workers` |
+| [**Sanctum**](https://github.com/Teycir/Sanctum) | Zero-trust encrypted vault with cryptographic plausible deniability. RAM-only, IPFS-backed. | `TypeScript` `Next.js` `CF Workers` |
