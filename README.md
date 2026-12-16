@@ -24,6 +24,7 @@
 - [CTF Write-ups](#ctf-write-ups)
 - [AI security tooling](#ai-security-tooling)
 - [API security tooling](#api-security-tooling)
+- [Cryptography tooling](#cryptography-tooling)
 
 ---
 <a name="security-cves"></a>
@@ -103,3 +104,14 @@
 | [**ApiHunter**](https://github.com/Teycir/ApiHunter) | Async API security scanner in Rust — CORS, CSP, GraphQL, JWT, OpenAPI, and active API posture checks. | `Rust` |
 | [**BurpAPISecuritySuite**](https://github.com/Teycir/BurpAPISecuritySuite) | Comprehensive Burp Suite API security extension — 15 attack types, 108+ payloads, BOLA/IDOR detection, AI integration, Nuclei & Turbo Intruder support. | `Java` `Python` |
 | [**CheckAPIs**](https://github.com/Teycir/checkapis) | Checks LLM API validity and status in batches then reports | `TypeScript` `Next.js` `CF Workers` |
+
+---
+
+<a name="cryptography-tooling"></a>
+## 🔒 Cryptography tooling
+
+| Project | Description | Tech |
+|:--------|:------------|:-----|
+| [**GhostChat**](https://github.com/Teycir/GhostChat) | True P2P encrypted chat via WebRTC. Messages vanish, no servers, no accounts, self-destructing. | `TypeScript` |
+| [**Timeseal**](https://github.com/Teycir/Timeseal) | Time-locked encryption vault with Dead Man's Switch. AES-256, split-key crypto. | `TypeScript` |
+| [**Sanctum**](https://github.com/Teycir/Sanctum) | Zero-trust encrypted vault with cryptographic plausible deniability. RAM-only, IPFS-backed. | `TypeScript` |
