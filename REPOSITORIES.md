@@ -87,6 +87,7 @@ Organized by domain/type of application. **100+ repositories** across security, 
 
 | Project | Description | Tech | Private |
 |---------|-------------|------|---------|
+| [mcp-python-interpreter-cve](https://github.com/Teycir/mcp-python-interpreter-cve) | mcp-python-interpreter unauthenticated RCE via streamable-http/sse on `0.0.0.0:8000`; `run_python_code` runs caller Python via `eval()`/`exec()` with full builtins (CVE-2026-155815) | Python | No |
 | [lightpanda-cve](https://github.com/Teycir/lightpanda-cve) | Lightpanda `AudioData` integer overflow → OOB read → remote DoS (CVE-2026-155919) | Zig/TypeScript | No |
 | [mcpjungle-init-rce](https://github.com/Teycir/mcpjungle-init-rce) | MCPJungle unauthenticated `POST /init` → admin token or dev mode → STDIO MCP server RCE (CVE-2026-145359) | Go | No |
 | [bb-browser-hub-rce-cve-ready](https://github.com/Teycir/bb-browser-hub-rce-cve-ready) | bb-browser Hub Mode browser clip missing auth → eval, cookie theft, local file read (CVE-2026-145360) | TypeScript | No |

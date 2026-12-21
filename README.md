@@ -32,6 +32,7 @@
 
 | CVE | Vendor | Severity | Description |
 |:----|:-------|:---------|:------------|
+| [**CVE-2026-155815**](https://www.cve.org/CVERecord?id=CVE-2026-155815) | yzfly | **Critical 9.8** | **mcp-python-interpreter** — streamable-http/sse transports bind to `0.0.0.0:8000` with no authentication and expose `run_python_code`, which passes caller input to `eval()`/`exec()` with full builtins; default Dockerfile ships the HTTP transport with DNS-rebinding protection disabled (CVSS 3.1: 9.8). |
 | [**CVE-2026-147579**](https://www.cve.org/CVERecord?id=CVE-2026-147579) | ByteDance | **Critical 9.3** | **agent-infra/sandbox** — nginx API-key gateway auth bypass via `$request_uri` query-string suffix (`?x=.json`); unauthenticated file download via `/v1/file/download` and container-root RCE via `/v1/shell/ws` + passwordless `sudo` (CVSS 3.1: 9.8). |
 | [**CVE-2026-145359**](https://www.cve.org/CVERecord?id=CVE-2026-145359) | mcpjungle | **Critical 9.2** | **MCPJungle** — unauthenticated `POST /init` hands out the admin token or disables auth, then lets attackers register STDIO MCP servers for remote code execution. |
 | [**CVE-2026-145360**](https://www.cve.org/CVERecord?id=CVE-2026-145360) | epiral | **Critical 9.1** | **bb-browser** — Hub Mode registers its browser clip without auth; `eval`, `cookies`, and `file://` open run in logged-in tabs, stealing HttpOnly cookies and reading local files. |
@@ -54,6 +55,7 @@
 
 | Project | Description |
 |:--------|:------------|
+| [**mcp-python-interpreter-cve**](https://github.com/Teycir/mcp-python-interpreter-cve) | mcp-python-interpreter security research — unauthenticated RCE via streamable-http/sse transports bound to `0.0.0.0:8000`; `run_python_code` runs caller Python via `eval()`/`exec()` with full builtins and no sandbox (CVE-2026-155815, CWE-306). PoCs, evidence, vendor timeline. |
 | [**agent-infra-sandbox-auth-bypass**](https://github.com/Teycir/agent-infra-sandbox-auth-bypass) | agent-infra/sandbox nginx API-key gateway auth bypass via `$request_uri` query-string suffix (`?x=.json`); unauthenticated file download via `/v1/file/download` and container-root RCE via `/v1/shell/ws` + passwordless `sudo` (CVE-2026-147579, CWE-288). PoCs, evidence, vendor timeline. |
 | [**mcpjungle-init-rce**](https://github.com/Teycir/mcpjungle-init-rce) | MCPJungle security research — unauthenticated `POST /init` yields the admin token (or disables auth) and registers STDIO MCP servers for RCE (CVE-2026-145359). PoCs, evidence, vendor timeline. |
 | [**bb-browser-hub-rce-cve-ready**](https://github.com/Teycir/bb-browser-hub-rce-cve-ready) | bb-browser security research — Hub Mode browser clip is unauthenticated; `eval`, `cookies`, and `file://` open run in logged-in tabs (CVE-2026-145360). PoCs, evidence. |
