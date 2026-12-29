@@ -93,6 +93,7 @@ Organized by domain/type of application. **100+ repositories** across security, 
 | [bb-browser-hub-rce-cve-ready](https://github.com/Teycir/bb-browser-hub-rce-cve-ready) | bb-browser Hub Mode browser clip missing auth → eval, cookie theft, local file read (CVE-2026-145360) | TypeScript | No |
 | [supergateway-security-research](https://github.com/Teycir/supergateway-security-research) | Supergateway DoS via prototype-inherited sessionId and CSWSH via missing Origin validation (CVE-2026-131857, CVE-2026-132121) | TypeScript | No |
 | [cli-mcp-server-jail-escape-cve-ready](https://github.com/Teycir/cli-mcp-server-jail-escape-cve-ready) | cli-mcp-server `ALLOWED_DIR` prefix-containment bypass → sibling directory read via prompt-injected MCP tool calls (CVE-2026-155816) | Python | No |
+| [mcphub-desktop-cve](https://github.com/Teycir/mcphub-desktop-cve) | MCPHub Desktop committed updater signing key with empty password → forged updates, code execution on install (CVE-2026-161333) | Rust/TypeScript | No |
 | [markdownify-mcp-repo-ssrf](https://github.com/Teycir/markdownify-mcp-repo-ssrf) | markdownify-mcp unbounded URL fetch → memory exhaustion and request hangs (CVE-2026-145358) | TypeScript | No |
 | [everos-cors-file-exfil](https://github.com/Teycir/everos-cors-file-exfil) | EverOS permissive CORS + `file://` ingestion → local file exfiltration (CVE-2026-137091) | Python | No |
 | [agentfs-cve](https://github.com/Teycir/agentfs-cve) | Turso AgentFS NFSv3 `LOOKUP` path traversal escapes the overlay root (CVE-2026-145355) | Rust | No |
